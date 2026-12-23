@@ -1,7 +1,6 @@
 # build the image for devboard frontend and push the docker hub
 
 name: CI
-
 on:
   push:
     branches: [master]
