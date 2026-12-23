@@ -1,1 +1,24 @@
+# build the image for devboard frontend and push the docker hub
+name: CI
+
+on:
+  push:
+    branches: [master]
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+
+      - name: Docker Setup [Login]
+        uses: docker/login-action@v4
+        with:
+          username: ${{rahak2202}}
+          password: ${{Jay@092773271}}
+
+      #- name: Docker Build  
+      
+    
 
